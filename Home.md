@@ -6,6 +6,6 @@
 ***
 # Topics
 * Networking
-* [[OpnSense]]
-* [[Obuntu]]
-* [[CentOs]]
+###* [[OpnSense]]
+###* [[Obuntu]]
+###* [[CentOs]]
