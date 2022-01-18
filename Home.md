@@ -1,5 +1,5 @@
 # Trevor's Tech Journal
-## Course Journal
+## Course Journals
 * [[SYS-255F19]]
 * [[NET150]]
 
