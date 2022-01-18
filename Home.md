@@ -1,6 +1,6 @@
 # Trevor's Tech Journal
 ## Course Journal
-* [[SYS-F19]]
+* [[SYS-255F19]]
 
 ***
 # Topics
