@@ -1,5 +1,5 @@
 
-##Number Systems - Decimal, Binary, Octal and Hexadecimal
+## Number Systems - Decimal, Binary, Octal and Hexadecimal
 
 Writing decimal (base 10) is the appropriate way to display a solution on a math exam. For example (using digits 0-9) 7 + 9 = 79.
 
