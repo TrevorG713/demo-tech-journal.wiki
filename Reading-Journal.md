@@ -13,7 +13,6 @@ Seeing how the operating system is storing the images data was interesting.
 
 ## Network Connectivity Testing Lab
 
-Record the following for the ipconfig, ping, tracert, and nslookup commands:
 Using the command ipconfig shows you the network adapter’s information, such as IP address, subnet mask and gateway.
 You can use this command by typing "ipconfig" into your command prompt and hitting enter.
 
